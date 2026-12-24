@@ -31,11 +31,11 @@ Select a local directory, mapped network drive or UNC share, and choose a separa
 
 ### Application Interface
 
-![Folder Properties Scanner Interface](assets/application.png)
+![Folder Properties Scanner Interface](assets/Window-GUI.png)
 
 ### Generated CSV Report
 
-![Generated CSV Report](assets/csv-report.png)
+![Generated CSV Report](assets/Output.png)
 ## Architecture
 
 ```mermaid
