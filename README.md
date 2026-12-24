@@ -27,6 +27,15 @@ Select a local directory, mapped network drive or UNC share, and choose a separa
 - Formula-like names are visibly prefixed with `TEXT: ` in the CSV; normal names remain unchanged.
 - Reports use unique filenames with a whole-scan status to avoid silent overwrites.
 
+## Application Screenshots
+
+### Application Interface
+
+![Folder Properties Scanner Interface](assets/application.png)
+
+### Generated CSV Report
+
+![Generated CSV Report](assets/csv-report.png)
 ## Architecture
 
 ```mermaid
