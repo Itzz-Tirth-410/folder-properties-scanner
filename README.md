@@ -97,7 +97,7 @@ To perform the source smoke check locally:
 & .\tests\Test-Source.ps1
 ```
 
-The repository also contains a Windows CI workflow that checks syntax and embedded C# compilation. It is intended to run after the repository is published; no successful GitHub Actions run is claimed in this source package.
+The repository includes a Windows CI workflow using GitHub Actions to validate PowerShell syntax and embedded C# compilation automatically. The workflow has successfully passed validation on the main branch.
 
 ## Safe manual tests
 
