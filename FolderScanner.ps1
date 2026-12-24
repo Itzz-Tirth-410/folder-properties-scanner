@@ -511,7 +511,7 @@ namespace FolderScannerBusinessV113
             Panel header = new Panel { BackColor = Color.FromArgb(23,54,93), Location = new Point(0,0), Size = new Size(760,86), Dock = DockStyle.Top };
             Label title = new Label { Text = "Folder Properties Scanner", ForeColor = Color.White, Font = new Font("Segoe UI", 19, FontStyle.Bold),
                 Location = new Point(20,10), Size = new Size(720,38) };
-            Label subtitle = new Label { Text = "Business Security Edition  |  Local and network directory reporting",
+            Label subtitle = new Label { Text = "Business Security Edition  |  Developed by Tirth Modi",
                 ForeColor = Color.WhiteSmoke, Location = new Point(22,51), Size = new Size(716,25) };
             header.Controls.Add(title); header.Controls.Add(subtitle); Controls.Add(header);
 
