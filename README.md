@@ -1,5 +1,11 @@
 # Folder Properties Scanner
 
+[![Windows CI](https://github.com/Itzz-Tirth-410/folder-properties-scanner/actions/workflows/source-check.yml/badge.svg?branch=main)](https://github.com/Itzz-Tirth-410/folder-properties-scanner/actions/workflows/source-check.yml)
+![Version](https://img.shields.io/badge/Version-1.1.3-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4)
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE)
+![Language](https://img.shields.io/badge/Language-C%23-512BD4)
+
 <img src="assets/FolderScanner_Icon.png" width="96" alt="Folder Properties Scanner icon" />
 
 **A Windows desktop utility for automated file and folder metadata reporting.**
